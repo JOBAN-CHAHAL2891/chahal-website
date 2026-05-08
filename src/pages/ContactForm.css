@@ -1,0 +1,116 @@
+body{
+    font-family: "Poppins";
+}
+
+.CF_wrapper{
+    position: relative;
+    background-image: var(--background-image);
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow: hidden;
+    
+}
+
+.CF_overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(3px);
+  filter: brightness(0.9);
+}
+
+.CF_wholecontent{
+    position: relative;
+    z-index: 2;
+}
+
+.CF_into_details{
+    color: var(--text-color);
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.CF_form,
+.CP_ending,
+.CP_ending_social,
+.CP_ending_linkedin {
+    color: var(--text-color);
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.CF_into_details {
+    padding: 30px;
+}
+
+.CF_into_details .name,
+.country,
+.address {
+    text-transform: uppercase;
+    color: var(--text-color);
+    font-size: 25px;
+    font-weight: 900;
+    padding: 5px;
+}
+.email {
+    color: var(--text-color);
+    font-size: 20px;
+    padding: 5px;
+}
+
+
+.CF_form {
+    margin-top: 10px;
+}
+
+.contact_form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.contact_form label {
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.contact_form input,
+.contact_form textarea {
+    padding: 8px;
+    color: var(--secondary-text);
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.CP_button {
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+
+.CP_ending {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* ======================================================================================= */
+
+@media (max-width: 768px) {
+
+    .CF_into_details .name , .address,.country,.email{
+        font-size: 20px;
+    }
+
+}

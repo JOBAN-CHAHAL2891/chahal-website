@@ -1,0 +1,41 @@
+/* DARK THEME */
+
+:root {
+  --background-image: url("/images/black.jpeg");
+  --text-color:white;
+  --secondary-text: silver;
+  --border-color: white;
+  --shadow: white;
+  --head:rgb(119, 6, 6);
+  --btn_bg : white;
+  --btn_text:black;
+}
+
+
+/* LIGHT THEME */
+
+.light-theme {
+  --background-image: url("/images/final.jpg");
+  --text-color: black;
+  --secondary-text: rgb(36, 33, 33);
+  --border-color: black;
+  --shadow: black;
+  --btn_bg :black;
+  --btn_text:white;
+}
+
+@font-face {
+  font-family: "Poppins";
+
+  src: url("./assets/fonts/Poppins-Regular.ttf");
+
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "main";
+
+  src: url("./assets/fonts/RubikMonoOne-Regular.ttf");
+
+  font-weight: normal;
+}

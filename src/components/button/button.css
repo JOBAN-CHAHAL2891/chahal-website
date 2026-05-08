@@ -1,0 +1,22 @@
+button{
+    all: unset;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding :20px 20px;
+    color: var(--btn_text);
+    border-radius: 20px;
+    background-color: var(--btn_bg);
+    border:1px solid var(--btn_text);
+    font-size: 15px;
+    font-family: 'Poppins';
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform:uppercase;
+
+}
+button:hover{
+    color: var(--btn_bg);
+    background-color: var(--btn_text);
+}

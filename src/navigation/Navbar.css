@@ -1,0 +1,119 @@
+/* NAV BAR CONTAINER */
+.nav{
+  background-color: black;
+  font-family:"Poppins";
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1000;
+}
+
+/* HAMBURGER FIRST (hidden on desktop) */
+.menu-icon {
+  display: none;
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+}
+
+/* LOGO */
+.front{
+  color: white;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  cursor: pointer;
+}
+
+/* NAV LINKS (DESKTOP) */
+.nav-links{
+  width: 40%;
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;
+  gap: 0; 
+  list-style: none;
+}
+
+/* list items kept exactly as before */
+.nav-links li {
+  width: 180px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: uppercase;
+  font-size: 18px;
+  transition: background-color 0.5s ease; 
+  border-radius: 4px; 
+}
+
+/* anchors */
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  padding: 22px 0;       
+  width: 100%;
+  text-align: center;
+}
+
+/* hover same as original */
+.nav-links li:hover {
+  background-color: rgb(119, 6, 6);
+  transition: 0.2;
+}
+
+.nav-links a.active {
+  background-color: rgb(119, 6, 6);
+}
+
+/* =================================================================================================================*/
+
+@media (max-width: 768px) {
+
+
+  /* Show hamburger before the logo on mobile */
+  .menu-icon {
+    display: block;
+    margin-left: -60px;  
+}
+
+  /* Positioning of left area: ensure hamburger then logo */
+  .nav {
+    padding: 0 90px;
+}
+
+  /* Hide desktop menu on mobile */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: fixed;         /* sits above page */
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: black;
+    padding: 5px 0;
+    z-index: 9999;           /* above all content */
+  }
+
+  /* Open mobile menu */
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+    font-weight: 600;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+  }
+
+  .nav-links li:hover {
+    background-color: red;
+  }
+}
